@@ -1,0 +1,869 @@
+[
+  {
+    "title": "Paneer Butter Masala",
+    "category": "Vegetarian",
+    "imagePath": "images/paneer_butter_masala.jpg",
+    "ingredients": [
+      "Paneer cubes",
+      "Tomatoes",
+      "Cashews",
+      "Butter",
+      "Cream",
+      "Garam masala",
+      "Red chili powder",
+      "Ginger garlic paste"
+    ],
+    "steps": [
+      "Heat butter in a pan and sauté ginger-garlic paste.",
+      "Add chopped tomatoes and cook until soft.",
+      "Blend tomatoes and cashews into a smooth paste.",
+      "Pour the paste back into the pan and cook with spices.",
+      "Add paneer cubes and simmer for a few minutes.",
+      "Stir in cream and cook for 2 more minutes.",
+      "Serve hot with roti or naan."
+    ],
+    "prepTime": "15",
+    "cookTime": "20",
+    "calories": 280,
+    "rating": 4,
+    "favorite": false
+  },
+  {
+    "title": "Veg Pulao",
+    "category": "Vegetarian",
+    "imagePath": "images/veg_pulao.jpg",
+    "ingredients": [
+      "Rice",
+      "Carrots",
+      "Beans",
+      "Green peas",
+      "Cinnamon",
+      "Cloves",
+      "Ghee"
+    ],
+    "steps": [
+      "Wash rice and soak for 15 minutes.",
+      "Heat ghee and add whole spices.",
+      "Add chopped vegetables and sauté for 3 minutes.",
+      "Add rice and mix gently.",
+      "Pour water and season with salt.",
+      "Cook until rice is soft and fluffy.",
+      "Let rest for 5 minutes before serving."
+    ],
+    "prepTime": "10",
+    "cookTime": "20",
+    "calories": 0,
+    "rating": 2,
+    "favorite": false
+  },
+  {
+    "title": "Palak Paneer",
+    "category": "Vegetarian",
+    "imagePath": "images/palak_paneer.jpg",
+    "ingredients": [
+      "Paneer",
+      "Spinach",
+      "Garlic",
+      "Onion",
+      "Green chili",
+      "Butter"
+    ],
+    "steps": [
+      "Blanch spinach and make a puree.",
+      "Heat butter and sauté chopped garlic.",
+      "Add onions and cook until translucent.",
+      "Pour in spinach puree and cook 4 minutes.",
+      "Add paneer cubes and simmer.",
+      "Season with salt and spices.",
+      "Serve with chapati or rice."
+    ],
+    "prepTime": "12",
+    "cookTime": "15",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Vegetable Curry",
+    "category": "Vegetarian",
+    "imagePath": "images/veg_curry.jpg",
+    "ingredients": [
+      "Potatoes",
+      "Carrots",
+      "Beans",
+      "Peas",
+      "Curry masala",
+      "Oil"
+    ],
+    "steps": [
+      "Heat oil and sauté onions.",
+      "Add vegetables and cook for 5 minutes.",
+      "Pour water and bring to a boil.",
+      "Add curry masala and mix well.",
+      "Simmer until vegetables are soft.",
+      "Adjust salt and consistency.",
+      "Serve warm with rice."
+    ],
+    "prepTime": "10",
+    "cookTime": "25",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Chole Masala",
+    "category": "Vegetarian",
+    "imagePath": "images/chole_masala.jpg",
+    "ingredients": [
+      "Chickpeas",
+      "Tomatoes",
+      "Onions",
+      "Spices",
+      "Ginger garlic paste"
+    ],
+    "steps": [
+      "Soak chickpeas overnight and pressure-cook.",
+      "Sauté onions until golden.",
+      "Add tomatoes and cook until mushy.",
+      "Mix in spices and cooked chickpeas.",
+      "Simmer for 10 minutes.",
+      "Add coriander leaves.",
+      "Serve with bhature or rice."
+    ],
+    "prepTime": "15",
+    "cookTime": "30",
+    "calories": 0,
+    "rating": 0,
+    "favorite": true
+  },
+  {
+    "title": "Chicken Biryani",
+    "category": "Non-Veg",
+    "imagePath": "images/chicken_biryani.jpg",
+    "ingredients": [
+      "Chicken",
+      "Basmati rice",
+      "Onions",
+      "Yogurt",
+      "Mint",
+      "Biryani masala"
+    ],
+    "steps": [
+      "Marinate chicken with yogurt and spices for 30 mins.",
+      "Fry onions until golden (birista).",
+      "Boil rice until 70% cooked.",
+      "Layer chicken and rice in a pot.",
+      "Add fried onions and mint leaves.",
+      "Seal and cook on low flame (dum) for 20 minutes.",
+      "Serve hot with raita."
+    ],
+    "prepTime": "20",
+    "cookTime": "45",
+    "calories": 0,
+    "rating": 5,
+    "favorite": false
+  },
+  {
+    "title": "Chicken 65",
+    "category": "Non-Veg",
+    "imagePath": "images/chicken65.jpg",
+    "ingredients": [
+      "Chicken",
+      "Cornflour",
+      "Red chili powder",
+      "Curd",
+      "Curry leaves"
+    ],
+    "steps": [
+      "Marinate chicken with spices and curd.",
+      "Heat oil in a pan.",
+      "Deep fry chicken pieces until crispy.",
+      "Sauté curry leaves in butter.",
+      "Mix fried chicken with tempered spices.",
+      "Serve hot as a starter."
+    ],
+    "prepTime": "15",
+    "cookTime": "20",
+    "calories": 0,
+    "rating": 4,
+    "favorite": true
+  },
+  {
+    "title": "Grilled Chicken",
+    "category": "Non-Veg",
+    "imagePath": "images/grilled_chicken.jpg",
+    "ingredients": [
+      "Chicken breast",
+      "Olive oil",
+      "Garlic",
+      "Pepper",
+      "Lemon"
+    ],
+    "steps": [
+      "Marinate chicken with garlic and pepper.",
+      "Preheat grill.",
+      "Brush grill with oil.",
+      "Cook chicken 6–7 mins each side.",
+      "Squeeze lemon on top.",
+      "Serve with salad."
+    ],
+    "prepTime": "20",
+    "cookTime": "25",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Fish Fry",
+    "category": "Non-Veg",
+    "imagePath": "images/fish_fry.jpg",
+    "ingredients": [
+      "Fish slices",
+      "Chili powder",
+      "Lemon",
+      "Oil",
+      "Turmeric"
+    ],
+    "steps": [
+      "Marinate fish with spices.",
+      "Heat oil in a pan.",
+      "Shallow fry fish on medium heat.",
+      "Flip gently after 5 minutes.",
+      "Cook until golden brown.",
+      "Serve with onions and lemon."
+    ],
+    "prepTime": "15",
+    "cookTime": "15",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Egg Curry",
+    "category": "Non-Veg",
+    "imagePath": "images/egg_curry.jpg",
+    "ingredients": [
+      "Eggs",
+      "Tomatoes",
+      "Onions",
+      "Garlic",
+      "Spices"
+    ],
+    "steps": [
+      "Boil eggs and peel them.",
+      "Sauté onions until soft.",
+      "Add tomatoes and cook into a gravy.",
+      "Season with chili powder and garam masala.",
+      "Add eggs and simmer 5 minutes.",
+      "Serve with rice or chapati."
+    ],
+    "prepTime": "10",
+    "cookTime": "20",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Masala Peanuts",
+    "category": "Snacks",
+    "imagePath": "images/masala_peanuts.jpg",
+    "ingredients": [
+      "Peanuts",
+      "Besan",
+      "Chili powder",
+      "Oil",
+      "Salt"
+    ],
+    "steps": [
+      "Mix peanuts with besan and spices.",
+      "Sprinkle little water to bind.",
+      "Heat oil in a pan.",
+      "Deep fry peanuts until crispy.",
+      "Drain excess oil.",
+      "Serve warm."
+    ],
+    "prepTime": "10",
+    "cookTime": "15",
+    "calories": 0,
+    "rating": 3,
+    "favorite": true
+  },
+  {
+    "title": "Veg Sandwich",
+    "category": "Snacks",
+    "imagePath": "images/veg_sandwich.jpg",
+    "ingredients": [
+      "Bread",
+      "Butter",
+      "Cucumber",
+      "Tomato",
+      "Chutney"
+    ],
+    "steps": [
+      "Apply butter and chutney on bread.",
+      "Layer sliced vegetables.",
+      "Sprinkle pepper.",
+      "Cover with another slice.",
+      "Cut and serve fresh."
+    ],
+    "prepTime": "10",
+    "cookTime": "5",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "French Fries",
+    "category": "Snacks",
+    "imagePath": "images/fries.jpg",
+    "ingredients": [
+      "Potatoes",
+      "Salt",
+      "Oil"
+    ],
+    "steps": [
+      "Cut potatoes into long strips.",
+      "Soak in cold water for 10 minutes.",
+      "Pat dry completely.",
+      "Deep fry once on low heat.",
+      "Refry on high heat for crispiness.",
+      "Add salt and serve."
+    ],
+    "prepTime": "10",
+    "cookTime": "15",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Samosa",
+    "category": "Snacks",
+    "imagePath": "images/samosa.jpg",
+    "ingredients": [
+      "Potatoes",
+      "Peas",
+      "Spices",
+      "Maida",
+      "Oil"
+    ],
+    "steps": [
+      "Prepare spicy potato stuffing.",
+      "Knead dough and roll into cones.",
+      "Fill stuffing inside.",
+      "Seal edges using water.",
+      "Deep fry until golden.",
+      "Serve with chutney."
+    ],
+    "prepTime": "20",
+    "cookTime": "15",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Bread Pakoda",
+    "category": "Snacks",
+    "imagePath": "images/bread_pakoda.jpg",
+    "ingredients": [
+      "Bread",
+      "Besan batter",
+      "Potato stuffing"
+    ],
+    "steps": [
+      "Prepare potato mixture.",
+      "Stuff mixture between bread.",
+      "Dip bread in besan batter.",
+      "Deep fry until crispy.",
+      "Serve hot with sauce."
+    ],
+    "prepTime": "10",
+    "cookTime": "10",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Gulab Jamun",
+    "category": "Desserts",
+    "imagePath": "images/gulab_jamun.jpg",
+    "ingredients": [
+      "Milk powder",
+      "Maida",
+      "Sugar syrup",
+      "Ghee"
+    ],
+    "steps": [
+      "Make dough using milk powder and maida.",
+      "Roll small smooth balls.",
+      "Heat ghee on low flame.",
+      "Fry balls until golden.",
+      "Prepare sugar syrup separately.",
+      "Soak fried balls in warm syrup.",
+      "Rest for 30 minutes before serving."
+    ],
+    "prepTime": "15",
+    "cookTime": "20",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Rasgulla",
+    "category": "Desserts",
+    "imagePath": "images/rasgulla.jpg",
+    "ingredients": [
+      "Chenna",
+      "Sugar",
+      "Water",
+      "Cardamom"
+    ],
+    "steps": [
+      "Knead chenna until smooth.",
+      "Roll into small balls.",
+      "Boil sugar syrup in a wide pan.",
+      "Drop balls gently into syrup.",
+      "Cook for 12 minutes.",
+      "Let cool before serving."
+    ],
+    "prepTime": "20",
+    "cookTime": "15",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Chocolate Brownie",
+    "category": "Desserts",
+    "imagePath": "images/brownies.jpg",
+    "ingredients": [
+      "Flour",
+      "Cocoa powder",
+      "Eggs",
+      "Butter",
+      "Sugar"
+    ],
+    "steps": [
+      "Mix butter and sugar until fluffy.",
+      "Add eggs and whisk.",
+      "Add dry ingredients and fold.",
+      "Pour into greased tray.",
+      "Bake for 25 minutes.",
+      "Let cool before cutting."
+    ],
+    "prepTime": "10",
+    "cookTime": "25",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Ice Cream Sundae",
+    "category": "Desserts",
+    "imagePath": "images/sundae.jpg",
+    "ingredients": [
+      "Ice cream",
+      "Chocolate syrup",
+      "Nuts"
+    ],
+    "steps": [
+      "Scoop ice cream in a bowl.",
+      "Pour chocolate syrup.",
+      "Add nuts and cherries.",
+      "Serve immediately."
+    ],
+    "prepTime": "5",
+    "cookTime": "0",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Carrot Halwa",
+    "category": "Desserts",
+    "imagePath": "images/carrot_halwa.jpg",
+    "ingredients": [
+      "Carrots",
+      "Milk",
+      "Sugar",
+      "Ghee",
+      "Cardamom"
+    ],
+    "steps": [
+      "Grate carrots finely.",
+      "Cook carrots in milk until soft.",
+      "Add sugar and mix well.",
+      "Cook until thick.",
+      "Add ghee and cardamom.",
+      "Serve warm."
+    ],
+    "prepTime": "15",
+    "cookTime": "25",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Idli Sambar",
+    "category": "Breakfast",
+    "imagePath": "images/idli_sambar.jpg",
+    "ingredients": [
+      "Idli batter",
+      "Dal",
+      "Vegetables",
+      "Sambar masala"
+    ],
+    "steps": [
+      "Pour batter into moulds.",
+      "Steam for 10 minutes.",
+      "Cook dal with veggies.",
+      "Add sambar masala.",
+      "Serve idlis with sambar and chutney."
+    ],
+    "prepTime": "20",
+    "cookTime": "30",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Aloo Paratha",
+    "category": "Breakfast",
+    "imagePath": "images/aloo_paratha.jpg",
+    "ingredients": [
+      "Wheat flour",
+      "Potatoes",
+      "Spices",
+      "Oil"
+    ],
+    "steps": [
+      "Prepare dough.",
+      "Mash potatoes with spices.",
+      "Stuff inside dough ball.",
+      "Roll into paratha.",
+      "Cook on tawa until golden."
+    ],
+    "prepTime": "20",
+    "cookTime": "10",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Poha",
+    "category": "Breakfast",
+    "imagePath": "images/poha.jpg",
+    "ingredients": [
+      "Poha",
+      "Onions",
+      "Peanuts",
+      "Spices"
+    ],
+    "steps": [
+      "Wash poha and drain.",
+      "Sauté onions and peanuts.",
+      "Add spices and mix.",
+      "Mix poha and cook for 2 mins."
+    ],
+    "prepTime": "10",
+    "cookTime": "10",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Upma",
+    "category": "Breakfast",
+    "imagePath": "images/upma.jpg",
+    "ingredients": [
+      "Rava",
+      "Onions",
+      "Mustard seeds",
+      "Ghee"
+    ],
+    "steps": [
+      "Heat ghee and crackle mustard.",
+      "Add onions and fry.",
+      "Add rava and roast lightly.",
+      "Pour water and mix.",
+      "Cook until thick and soft."
+    ],
+    "prepTime": "5",
+    "cookTime": "15",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Sandwich Omelette",
+    "category": "Breakfast",
+    "imagePath": "images/sandwich_omelette.jpg",
+    "ingredients": [
+      "Eggs",
+      "Bread",
+      "Salt",
+      "Pepper"
+    ],
+    "steps": [
+      "Whisk eggs with salt.",
+      "Cook omelette on pan.",
+      "Place bread slices over omelette.",
+      "Flip and fold.",
+      "Serve hot."
+    ],
+    "prepTime": "5",
+    "cookTime": "8",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Veg Fried Rice",
+    "category": "Quick Meals",
+    "imagePath": "images/veg_fried_rice.jpg",
+    "ingredients": [
+      "Rice",
+      "Veggies",
+      "Soy sauce"
+    ],
+    "steps": [
+      "Heat oil in wok.",
+      "Add chopped veggies.",
+      "Sauté on high flame.",
+      "Add rice and sauces.",
+      "Mix well and serve."
+    ],
+    "prepTime": "15",
+    "cookTime": "10",
+    "calories": 0,
+    "rating": 0,
+    "favorite": true
+  },
+  {
+    "title": "Pasta Alfredo",
+    "category": "Quick Meals",
+    "imagePath": "images/alfredo_pasta.jpg",
+    "ingredients": [
+      "Pasta",
+      "Cream",
+      "Cheese",
+      "Butter"
+    ],
+    "steps": [
+      "Boil pasta al dente.",
+      "Heat butter and add cream.",
+      "Mix cheese until smooth.",
+      "Toss pasta in sauce.",
+      "Serve warm."
+    ],
+    "prepTime": "10",
+    "cookTime": "15",
+    "calories": 0,
+    "rating": 0,
+    "favorite": true
+  },
+  {
+    "title": "Maggi Masala",
+    "category": "Quick Meals",
+    "imagePath": "images/maggi.jpg",
+    "ingredients": [
+      "Maggi noodles",
+      "Water",
+      "Masala packet"
+    ],
+    "steps": [
+      "Boil water in pan.",
+      "Add noodles and masala.",
+      "Cook for 2 minutes.",
+      "Serve hot."
+    ],
+    "prepTime": "2",
+    "cookTime": "5",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Egg Fried Rice",
+    "category": "Quick Meals",
+    "imagePath": "images/egg_fried_rice.jpg",
+    "ingredients": [
+      "Rice",
+      "Eggs",
+      "Veggies",
+      "Soy sauce"
+    ],
+    "steps": [
+      "Scramble eggs.",
+      "Add veggies and fry.",
+      "Add cooked rice.",
+      "Pour sauces and mix."
+    ],
+    "prepTime": "10",
+    "cookTime": "10",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Chicken Wrap",
+    "category": "Quick Meals",
+    "imagePath": "images/chicken_wrap.jpg",
+    "ingredients": [
+      "Tortilla",
+      "Chicken",
+      "Veggies",
+      "Sauces"
+    ],
+    "steps": [
+      "Heat tortilla.",
+      "Add chicken filling.",
+      "Add sauces and veggies.",
+      "Roll tight and serve."
+    ],
+    "prepTime": "10",
+    "cookTime": "10",
+    "calories": 0,
+    "rating": 0,
+    "favorite": true
+  },
+  {
+    "title": "Lemon Iced Tea",
+    "category": "Drinks",
+    "imagePath": "images/iced_tea.jpg",
+    "ingredients": [
+      "Tea",
+      "Lemon",
+      "Sugar",
+      "Ice"
+    ],
+    "steps": [
+      "Brew tea and cool.",
+      "Add sugar and lemon.",
+      "Pour over ice.",
+      "Serve chilled."
+    ],
+    "prepTime": "5",
+    "cookTime": "3",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Mango Smoothie",
+    "category": "Drinks",
+    "imagePath": "images/mango_smoothie.jpg",
+    "ingredients": [
+      "Mango",
+      "Milk",
+      "Sugar"
+    ],
+    "steps": [
+      "Cut mango pieces.",
+      "Blend with milk and sugar.",
+      "Serve cold."
+    ],
+    "prepTime": "5",
+    "cookTime": "0",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Cold Coffee",
+    "category": "Drinks",
+    "imagePath": "images/cold_coffee.jpg",
+    "ingredients": [
+      "Coffee",
+      "Milk",
+      "Ice",
+      "Sugar"
+    ],
+    "steps": [
+      "Blend coffee and milk.",
+      "Add sugar.",
+      "Pour into glass with ice."
+    ],
+    "prepTime": "5",
+    "cookTime": "0",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Orange Juice",
+    "category": "Drinks",
+    "imagePath": "images/orange_juice.jpg",
+    "ingredients": [
+      "Oranges",
+      "Sugar"
+    ],
+    "steps": [
+      "Extract orange juice.",
+      "Add sugar if needed.",
+      "Serve chilled."
+    ],
+    "prepTime": "5",
+    "cookTime": "0",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Watermelon Cooler",
+    "category": "Drinks",
+    "imagePath": "images/watermelon_cooler.jpg",
+    "ingredients": [
+      "Watermelon",
+      "Mint",
+      "Lemon"
+    ],
+    "steps": [
+      "Blend watermelon.",
+      "Add lemon and mint.",
+      "Serve cold."
+    ],
+    "prepTime": "5",
+    "cookTime": "0",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "chapathi",
+    "category": "breakfast",
+    "imagePath": "",
+    "ingredients": [
+      "wheat floor",
+      "water",
+      "ghee"
+    ],
+    "steps": [
+      "prepare dough",
+      "make chapathis",
+      "fry it"
+    ],
+    "prepTime": "10",
+    "cookTime": "2",
+    "calories": 0,
+    "rating": 0,
+    "favorite": false
+  },
+  {
+    "title": "Ramen",
+    "category": "Quick Meals",
+    "imagePath": "images/Ramen.jpg",
+    "ingredients": [
+      "Noodles",
+      "masala"
+    ],
+    "steps": [
+      "Boil the noodles",
+      "Add masala to the boiled noodles"
+    ],
+    "prepTime": "5",
+    "cookTime": "20",
+    "calories": 0,
+    "rating": 4,
+    "favorite": true
+  }
+]
